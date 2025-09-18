@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>SWF 콘텐츠 보기</title>
+  <script src="ruffle.js"></script>
+</head>
+<body>
+  <h2>SWF 콘텐츠 보기</h2>
+  <div id="player"></div>
+
+  <script>
+    const ruffle = window.RufflePlayer.newest();
+    const player = ruffle.createPlayer();
+    document.getElementById("player").appendChild(player);
+    player.load("tetris-3jentertainment.swf"); // 실제 SWF 파일 이름에 맞게 수정!
+  </script>
+</body>
+</html>
